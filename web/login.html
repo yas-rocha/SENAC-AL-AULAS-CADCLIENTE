@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - CadClientes</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+  <div class="container">
+    <form class="card" id="formLogin">
+      <h2>Entrar</h2>
+      <p class="sub">Acesse o sistema de cadastro de clientes</p>
+
+      <label>
+        E-mail
+        <input type="email" id="loginEmail" placeholder="voce@empresa.com" required>
+      </label>
+
+      <label>
+        Senha
+        <input type="password" id="loginSenha" placeholder="Sua senha" required>
+      </label>
+
+      <div class="extras">
+        <label class="check">
+          <input type="checkbox" id="manter"> Manter-me conectado
+        </label>
+        <button type="button" id="btnExemplo" class="link">Usar exemplo</button>
+      </div>
+
+      <button type="submit" class="btn">Entrar</button>
+
+      <p class="msg" id="msgLogin"></p>
+
+      <small>MVP • Projeto Integrador (UC1)</small>
+    </form>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
